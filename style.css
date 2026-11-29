@@ -315,7 +315,7 @@ input, select, textarea {
 
 .cursor-label {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 1px;
   color: var(--bg-deep);
@@ -840,7 +840,7 @@ body.cursor-view .cursor-dot {
 .fs-label {
   display: block;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 2px;
   color: var(--text-muted);
   margin-bottom: 4px;
@@ -1325,7 +1325,7 @@ body.cursor-view .cursor-dot {
 
 .scroll-text {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 2px;
 }
 
@@ -1504,7 +1504,7 @@ body.cursor-view .cursor-dot {
 
 .badge-role-tag {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
   color: var(--neon-cyan);
@@ -1717,7 +1717,7 @@ body.cursor-view .cursor-dot {
 
 .service-tags span {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 11px;
   padding: 4px 10px;
   border-radius: var(--border-radius-full);
   background: rgba(255, 255, 255, 0.05);
@@ -1776,7 +1776,7 @@ body.cursor-view .cursor-dot {
 
 .filter-count {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
   padding: 2px 7px;
   border-radius: 10px;
@@ -1865,7 +1865,7 @@ body.cursor-view .cursor-dot {
   top: 18px;
   right: 18px;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 1.5px;
   padding: 6px 14px;
@@ -2110,7 +2110,7 @@ body.cursor-view .cursor-dot {
 .behance-status {
   display: block;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
   color: #00C8FF;
@@ -2416,7 +2416,7 @@ body.cursor-view .cursor-dot {
   padding: 2px 7px;
   border-radius: 4px;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -2558,7 +2558,7 @@ body.cursor-view .cursor-dot {
 .wf-badge {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
   color: var(--ai-amber);
@@ -2694,7 +2694,7 @@ body.cursor-view .cursor-dot {
 .email-label {
   display: block;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 2px;
   color: var(--text-muted);
   margin-bottom: 6px;
@@ -2887,7 +2887,7 @@ body.cursor-view .cursor-dot {
   top: 50%;
   transform: translateY(-50%);
   pointer-events: none;
-  font-size: 10px;
+  font-size: 11px;
   color: var(--text-muted);
 }
 
@@ -3177,7 +3177,7 @@ body.cursor-view .cursor-dot {
 
 .legal-badge {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 2px;
   color: var(--ai-amber);
 }
