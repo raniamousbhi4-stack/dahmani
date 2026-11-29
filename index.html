@@ -11,7 +11,7 @@
   <meta name="description" content="Portfolio officiel de Dahmani Creator, designer graphique et créatif spécialisé en branding, logo design, affiches, packaging, UI/UX et motion design. Découvrez mes réalisations et mon univers créatif.">
   <meta name="keywords" content="Dahmani Creator, Graphic Designer, Creative Designer, Branding, Logo Design, Behance, Poster Design, Packaging, UI/UX, Motion Design, Direction Artistique">
   <meta name="author" content="Dahmani Creator">
-  <meta name="theme-color" content="#06070a">
+  <meta name="theme-color" content="#101a2c">
 
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website">
@@ -20,8 +20,9 @@
   <meta property="og:description" content="Direction artistique d'exception, identités visuelles fortes et expériences graphiques mémorables.">
   <meta property="og:image" content="assets/images/dahmani-portrait.jpg">
 
-  <!-- Favicon (Adobe Illustrator Vector Anchor SVG) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2308090C'/><path d='M30 25 L65 25 C80 25, 80 50, 65 50 L45 50 L45 75 L30 75 Z' fill='%23FF7A00'/><circle cx='68' cy='65' r='10' fill='%23FFB703'/></svg>">
+  <!-- Favicon (Dahmani Creator Official Logo) -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
 
   <!-- Google Fonts: Syne (Award-Winning Creative Direction & Avant-Garde Display), Plus Jakarta Sans (Editorial & Clean Body), Space Grotesk (Vector Precision & Technical) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +32,7 @@
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
-<body data-cursor="default">
+<body data-cursor="default" data-barba="wrapper">
 
   <!-- Subtle Analog Film Grain Noise Overlay -->
   <div class="noise-overlay" aria-hidden="true"></div>
@@ -55,6 +56,10 @@
       <div class="preloader-badge">
         <span class="pulse-dot"></span>
         <span class="preloader-sub">PORTFOLIO EXPÉRIENCE // 2026</span>
+      </div>
+      <!-- Official Brand Logo -->
+      <div class="preloader-logo-wrap">
+        <img src="assets/logo.png" alt="Dahmani Creator Studio Logo" class="preloader-logo-img">
       </div>
       <div class="preloader-brand">
         <span class="char-span" data-char="D">D</span>
@@ -84,17 +89,24 @@
     </div>
   </div>
 
+  <script>
+    /* Instant failsafe: ensures preloader never obstructs content */
+    setTimeout(function() {
+      var p = document.getElementById('preloader');
+      if (p && !p.classList.contains('preloader-hidden')) {
+        p.classList.add('preloader-hidden');
+        document.body.classList.add('js-loaded');
+      }
+    }, 850);
+  </script>
+
   <!-- Header / Navigation -->
   <header class="site-header" id="header">
     <div class="header-inner container">
       <!-- Brand Logo -->
       <a href="#home" class="brand-logo" aria-label="Dahmani Creator — Accueil">
         <span class="logo-symbol">
-          <svg viewBox="0 0 32 32" width="30" height="30" fill="none">
-            <rect width="32" height="32" rx="8" fill="#151924" stroke="rgba(255,122,0,0.35)" stroke-width="1.5"/>
-            <path d="M8 7 L18 7 C23 7, 25 11, 25 16 C25 21, 23 25, 18 25 L8 25 Z" fill="none" stroke="#FF7A00" stroke-width="2.5" stroke-linejoin="round"/>
-            <rect x="15" y="13" width="6" height="6" fill="#00D2FF" stroke="#08090C" stroke-width="1"/>
-          </svg>
+          <img src="assets/logo.png" alt="Dahmani Creator Studio Logo" class="brand-logo-img">
         </span>
         <span class="logo-text">
           <span class="logo-name">DAHMANI</span>
@@ -229,7 +241,7 @@
     </div>
   </div>
 
-  <main id="mainContent">
+  <main id="mainContent" data-barba="container" data-barba-namespace="home">
 
     <!-- ================================================================= -->
     <!-- 1. SECTION HOME / HERO                                            -->
@@ -2060,11 +2072,7 @@
         <!-- Col 1: Bio & Contacts -->
         <div class="footer-col footer-col-brand">
           <div class="footer-logo">
-            <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
-              <rect width="32" height="32" rx="8" fill="#151924" stroke="rgba(255,122,0,0.35)" stroke-width="1.5"/>
-              <path d="M8 7 L18 7 C23 7, 25 11, 25 16 C25 21, 23 25, 18 25 L8 25 Z" fill="none" stroke="#FF7A00" stroke-width="2.5" stroke-linejoin="round"/>
-              <rect x="15" y="13" width="6" height="6" fill="#00D2FF" stroke="#08090C" stroke-width="1"/>
-            </svg>
+            <img src="assets/logo.png" alt="Dahmani Creator Studio Logo" class="footer-logo-img">
             <span>DAHMANI CREATOR</span>
           </div>
           <p class="footer-brand-desc">
@@ -2212,11 +2220,17 @@
   </div>
 
 
-  <!-- GSAP & ScrollTrigger for high-precision Awwwards animations -->
+  <!-- GSAP 3 & ScrollTrigger for high-precision animations -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
-  <!-- Main JavaScript File -->
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <!-- Barba.js Core for Seamless Page Transitions -->
+  <script src="https://cdn.jsdelivr.net/npm/@barba/core@2.9.7/dist/barba.umd.js"></script>
+
+  <!-- Main Creative Script -->
   <script src="script.js"></script>
 
 </body>

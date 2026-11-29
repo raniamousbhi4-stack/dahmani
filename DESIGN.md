@@ -1,20 +1,23 @@
 ---
 name: Dahmani Creator Studio
-description: Direction artistique d'exception inspirée de l'univers professionnel d'Adobe Illustrator et du Graphic Design contemporain.
+description: Direction artistique d'exception contemporaine ancrée sur une palette Champagne Gold & Midnight Navy (#f7d48d & #101a2c), logo officiel unifié et chorégraphie d'animation Barba.js, GSAP 3 et Lenis.
 colors:
-  primary: "#FF7A00"
-  primary-glow: "rgba(255, 122, 0, 0.35)"
-  gold: "#FFB703"
-  vector-blue: "#2563EB"
-  vector-cyan: "#00D2FF"
-  neutral-bg-deep: "#08090C"
-  neutral-bg-primary: "#0B0E14"
-  neutral-bg-card: "#141824"
-  neutral-bg-card-hover: "#191E2D"
+  primary: "#f7d48d"
+  primary-glow: "rgba(247, 212, 141, 0.35)"
+  gold-light: "#fae4b2"
+  gold-dark: "#dfb96c"
+  vector-navy: "#1c2e4a"
+  behance-blue: "#0057FF"
+  neutral-bg-deep: "#101a2c"
+  neutral-bg-primary: "#0c1423"
+  neutral-bg-secondary: "#142036"
+  neutral-bg-card: "#182740"
+  neutral-bg-card-hover: "#1f3150"
   text-pure: "#FFFFFF"
-  text-primary: "#F1F5F9"
-  text-secondary: "#94A3B8"
-  text-muted: "#8A99AD"
+  text-primary: "#F8FAFC"
+  text-secondary: "#CBD5E1"
+  text-muted: "#94A3B8"
+  text-dark: "#101a2c"
 typography:
   display:
     fontFamily: "Syne, sans-serif"
@@ -50,126 +53,115 @@ components:
 
 ## Overview
 
-**Creative North Star: "The Vector Artisan Studio"**
+**Creative North Star: "The Champagne Gold & Midnight Obsidian Studio"**
 
-Le système de design de Dahmani Creator fusionne la rigueur géométrique et la virtuosité technique d'Adobe Illustrator avec les standards éditoriaux les plus pointus d'Awwwards et Behance. Conçu pour mettre en avant une autorité artistique immédiate dès les trois premières secondes, l'espace visuel traite l'écran comme un plan de travail digital (*Artboard Canvas*) où chaque repère, tracé de Bézier et proportion obéit à une intention graphique délibérée.
+Le système de design de Dahmani Creator incarne la quintessence du design graphique contemporain de calibre Awwwards et Behance. Entièrement articulé autour du contraste chromatique d'exception entre l'or champagne solaire (`#f7d48d`) et la profondeur architecturale du bleu nuit profond (`#101a2c`), l'interface met en majesté le logo officiel de marque (`assets/logo.png`) et orchestre une chorégraphie d'animation fluide propulsée par le trio **Lenis**, **GSAP 3 + ScrollTrigger**, et **Barba.js**.
 
-L'expérience évite les templates standardisés et les néons génériques au profit d'un contraste organique et luxueux : une toile obsidienne mate ultra-sombre relevée par des accents chauds d'ambre et d'or solaire emblématiques d'Illustrator, rythmée par la précision bleutée des repères vectoriels.
+Chaque surface, carte et élément interactif s'inscrit dans un univers de haute précision vectorielle où l'artisanat graphique rencontre la rigueur éditoriale.
 
 **Key Characteristics:**
-- **Artboard Precision :** Micro-points d'ancrage vectoriels (`.card-anchor`) aux quatre coins des cartes qui s'illuminent au survol.
-- **Typographic Authority :** Trio expressif avec `Syne` pour les titres architecturaux, `Plus Jakarta Sans` pour un corps de texte d'une pureté suisse, et `Space Grotesk` pour les coordonnées techniques.
-- **Authentic Artifact First :** L'interface sublime les réalisations réelles de Behance sans jamais inventer de fausses créations ni dénaturer les compositions d'origine.
+- **Signature Palette :** Contraste or champagne (`#f7d48d`) sur fond nuit obsidienne (`#101a2c`), atteignant un ratio de contraste impressionnant de 11.5:1 (bien au-delà des exigences WCAG AAA).
+- **Official Brand Mark :** Le logo officiel `assets/logo.png` est intégré comme emblème principal dans le favicon, le preloader immersif, la navigation haute et le pied de page.
+- **Cinematic Motion Trio :**
+  - **Lenis Smooth Scroll :** Défilement inertiel soyeux et fluide sans aucune saccade.
+  - **GSAP 3 + ScrollTrigger :** Révélations échelonnées (staggers) des cartes de projets, jauges de compétences et métriques Behance.
+  - **Barba.js :** Transitions d'écran sans rechargement pour une navigation instantanée.
+- **Authentic Artifact First :** L'interface présente exclusivement les 16 projets réels et vérifiés du profil Behance officiel (`https://www.behance.net/DahmaniCreator`).
 
 ---
 
 ## Colors
 
-### Primary & Brand Accents
-- **Illustrator Amber Flame (`--ai-amber: #FF7A00`) :** L'accent maître. Utilisé pour les boutons d'appel à l'action principaux, les points d'ancrage actifs, le curseur magnétique et les lueurs chaudes.
-- **Warm Solar Gold (`--ai-gold: #FFB703`) :** Teinte secondaire d'enrichissement pour les dégradés dynamiques et les statuts d'excellence.
-- **Illustrator Copper (`--ai-copper: #E65100`) :** Base sombre pour les dégradés profonds.
+### Primary Gold & Champagne Identity
+- **Champagne Gold (`--accent-gold / --ai-amber: #f7d48d`) :** La couleur d'accent maîtresse. Utilisée pour les boutons d'action, les bordures actives, les points d'ancrage, les jauges de compétences, les titres au survol et le curseur interactif.
+- **Pale Gold Highlight (`--accent-gold-light: #fae4b2`) :** Teinte claire d'enrichissement pour les dégradés et les reflets de lumière.
+- **Deep Warm Gold (`--accent-gold-dark: #dfb96c`) :** Teinte profonde pour les ombres dorées et transitions de dégradés.
+- **Gold Glow (`--accent-gold-glow: rgba(247, 212, 141, 0.35)`) :** Lueur douce appliquée aux cartes et boutons interactifs.
 
-### Vector Precision & Behance Accents
-- **Vector Selection Blue (`--vector-blue: #2563EB`) :** Rappelle la couleur des tracés actifs et des poignées de tangence dans Illustrator.
-- **Vector Cyan Anchor (`--vector-cyan: #00D2FF`) :** Utilisé pour les sélections actives, tags d'accentuation et repères géométriques.
-- **Behance Brand Blue (`--be-blue: #0057FF`) :** Réservé exclusivement aux liens directs et au badge officiel Behance.
+### Canvas & Midnight Hierarchy
+- **Midnight Obsidian Deep (`--bg-deep: #101a2c`) :** La toile de fond principale de l'ensemble du site.
+- **Deep Canvas Shadow (`--bg-primary: #0c1423`) :** Teinte profonde d'arrière-plan pour contraster avec les sections clés.
+- **Secondary Midnight Layer (`--bg-secondary: #142036`) :** Fond de sections alternées (Services, Behance).
+- **Elevated Card Surface (`--bg-card: #182740`) :** Fond des conteneurs, cartes de projets, fiches d'outils et formulaire.
+- **Interactive Card Hover (`--bg-card-hover: #1f3150`) :** Élévation interactive au survol.
+- **Frosted Glass (`--bg-glass: rgba(16, 26, 44, 0.88)`) :** Fond semi-transparent avec flou de surface pour la navbar et la modale.
 
-### Canvas & Neutral Hierarchy
-- **Deep Obsidian Slate (`--bg-deep: #08090C`) :** Fond principal, offrant un noir riche et feutré qui évite la dureté du `#000000` pur.
-- **Artboard Card Surface (`--bg-card: #141824`) :** Surface des conteneurs, cartes de services et panneaux d'outils.
-- **Card Hover Surface (`--bg-card-hover: #191E2D`) :** Élévation interactive au survol.
-- **Text Pure (`--text-pure: #FFFFFF`) :** Titres principaux, score de contraste 18.5:1.
-- **Text Primary (`--text-primary: #F1F5F9`) :** Sous-titres et introductions.
-- **Text Secondary (`--text-secondary: #94A3B8`) :** Corps de texte et descriptions de projets.
-- **Text Muted (`--text-muted: #8A99AD`) :** Métadonnées, dates et labels secondaires (conforme WCAG AA à 5.6:1).
+### Text Contrast Ratios
+- **Text Pure (`--text-pure: #FFFFFF`) :** Titres d'impact (ratio 18.5:1 sur fond `#101a2c`).
+- **Text Primary (`--text-primary: #F8FAFC`) :** Sous-titres et introductions.
+- **Text Secondary (`--text-secondary: #CBD5E1`) :** Paragraphes de corps et descriptions de projets.
+- **Text Muted (`--text-muted: #94A3B8`) :** Métadonnées et labels secondaires (5.8:1, conforme WCAG AA).
+- **Text Dark (`--text-dark: #101a2c`) :** Typographie sombre posée sur les boutons et pastilles or (`#f7d48d`) (ratio 11.5:1).
 
 ---
 
 ## Typography
 
 ### Display (`Syne`)
-- **Usage :** Titres de sections (`h2`), grands titres hero (`h1`), marques de modules et titres de cartes principales.
-- **Caractère :** Sculptural, contemporain, haute personnalité artistique sans compromis de lisibilité.
-- **Tracking :** Naturel à `-0.01em` (jamais d'espacement forcé qui déformerait les proportions des glyphes).
+- **Usage :** Titres de sections (`h2`), titres hero (`h1`), titres des fiches de réalisations.
+- **Caractère :** Sculptural, avant-gardiste, haute personnalité artistique.
+- **Tracking :** `-0.01em` naturel.
 
 ### Body (`Plus Jakarta Sans`)
-- **Usage :** Paragraphes, descriptions de projets, détails des compétences, champs de saisie du formulaire.
-- **Caractère :** Géométrique, moderne, hauteur d'x généreuse, optimisé pour les écrans haute densité.
+- **Usage :** Paragraphes explicatifs, fiches descriptives, formulaire et modale.
+- **Caractère :** Clarté géométrique, lisibilité optimale sur écran.
 
 ### Mono & Technical (`Space Grotesk`)
-- **Usage :** Coordonnées d'artboard, pourcentages d'outils, étiquettes techniques, compteurs de filtres et boutons d'action compacts.
-- **Caractère :** Précis, architectural, équilibré.
+- **Usage :** Badges logiciels, étiquettes de catégories, pourcentages d'expertise, compteurs de filtres et coordonnées.
+- **Caractère :** Précision géométrique et esprit studio de création.
 
 ---
 
-## Layout
+## Motion & Transitions
 
-- **Container Max-Width :** `1360px` avec gouttières fluides `clamp(20px, 4vw, 48px)`.
-- **Vertical Spacing :** Rythme de section généreux avec `clamp(75px, 9vw, 135px)`.
-- **Grid Systems :**
-  - Galerie portfolio : Grille asymétrique 2 colonnes avec mise en avant sur pleine largeur pour les projets phares.
-  - Compétences : Double colonne avec panneau outils (Creative Cloud) à gauche et matrice de savoir-faire à droite.
-  - Contact : Grille équilibrée 2 colonnes (coordonnées directes et formulaire de brief).
-- **Responsive Breakpoints :** `480px`, `600px`, `768px`, `992px`, `1024px`, `1200px`.
-
----
-
-## Elevation & Depth
-
-- **Tonal Layering :** Pas d'ombres découpées brutales. La profondeur est assurée par la stratification des teintes (`#08090C` ➔ `#11141D` ➔ `#141824`) et de fines bordures translucides `rgba(255, 255, 255, 0.08)`.
-- **Card Shadows :** `0 16px 40px -10px rgba(0, 0, 0, 0.75)` avec halo ambre subtil au survol `0 24px 50px -10px rgba(255, 122, 0, 0.18)`.
-- **Ambient Lighting Mesh :** Trois orbes de lumière floutés à 80px en arrière-plan (ambre `#FF7A00`, bleu vectoriel `#2563EB`, or solaire `#FFB703`) animés très lentement pour créer une respiration organique.
-
----
-
-## Shapes
-
-- **Borders & Micro-Frames :**
-  - Boutons d'action : `rounded-full (9999px)` pour un contact tactile immédiat.
-  - Cartes et conteneurs : `14px` à `22px` avec micro-points d'ancrage vectoriels carrés de `5×5px` aux sommets.
-  - Badges logiciels : `10px` avec bordure fine assortie à la couleur de chaque outil Adobe.
-- **Curseur Personnalisé :**
-  - Point central ambre vif (`8px`) avec lueur.
-  - Anneau magnétique suiveur (`38px`) qui s'adapte dynamiquement selon la zone survolée (affichage d'un libellé interactif comme `EXPLORER`, `OUVRIR`, `VOIR`).
+- **Lenis Easing :** `(t) => Math.min(1, 1.001 - Math.pow(2, -10 * t))` synchronisé au ticker GSAP.
+- **GSAP ScrollTrigger :** Révélation progressive au fur et à mesure du scroll :
+  - Hero stagger sur les lignes de titre et badges.
+  - Révélation des fiches projets avec translation `y: 50` et fondu.
+  - Remplissage fluide des jauges d'outils (`data-level`) à l'arrivée dans le viewport.
+  - Incrémentation dynamique des chiffres clés Behance (+16, +98%, etc.).
+- **Barba.js :** Transition douce entre pages et vues via fondu GSAP et repositionnement scrollbar instantané.
+- **Accessible Motion :** En mode `prefers-reduced-motion`, toutes les animations destructrices sont neutralisées tout en préservant des transitions d'opacité fluides de 0.15s pour garantir la clarté visuelle des états.
 
 ---
 
 ## Components
 
-### 1. Bouton Primaire (`.btn-primary`, `.btn-submit`, `.btn-send-direct`)
-- Dégradé signature : `linear-gradient(135deg, #FF7A00 0%, #FF9E00 45%, #FFB703 100%)`.
-- Texte : `#08090C` gras ultra-lisible.
-- Ombre portée : `0 10px 30px rgba(255, 122, 0, 0.35)`.
-- Hover : Translation `translateY(-3px)` et intensification de la lueur `rgba(255, 122, 0, 0.55)`.
+### 1. Logo Officiel (`assets/logo.png`)
+- Intégré dans l'entête de navigation (`.brand-logo-img`, 32×32px avec halo doré doux).
+- Intégré dans le preloader d'introduction (`.preloader-logo-img`, 52×52px dans son écrin vitré pulsating).
+- Intégré dans le pied de page (`.footer-logo-img`, 30×30px).
 
-### 2. Filtres de Réalisations (`.filter-btn`)
-- État inactif : Fond verre sombre `rgba(17, 20, 34, 0.6)` avec bordure subtile.
-- État actif : Ambre Illustrator plein `#FF7A00` avec texte sombre `#08090C` et lueur ambre.
+### 2. Boutons d'Action (`.btn-primary`, `.btn-talk`, `.btn-submit`, `.btn-send-direct`)
+- Fond en dégradé champagne doré : `linear-gradient(135deg, #f7d48d 0%, #fae4b2 45%, #dfb96c 100%)`.
+- Texte : `#101a2c` gras (contraste 11.5:1).
+- Halo doré : `box-shadow: 0 10px 30px rgba(247, 212, 141, 0.35)`.
 
-### 3. Cartes Logicielles (`.software-card`)
-- Carte individuelle avec puce officielle aux teintes de la Creative Cloud (Ai, Ps, Id, Ae, Fg, Pr).
-- Jauge de niveau avec dégradé dédié à l'identité chromatique du logiciel.
+### 3. Filtres de Réalisations (`.filter-btn`)
+- Inactif : Fond verre sombre `rgba(16, 26, 44, 0.6)` avec bordure or subtile.
+- Actif : Or champagne plein `#f7d48d` avec texte bleu nuit `#101a2c` et lueur dorée.
 
-### 4. Modale Quick-View (`.project-modal`)
-- Dialogue centré avec `role="dialog"`, `aria-modal="true"`, `aria-labelledby="modalTitle"`.
-- Bouton fermer tactile conforme de `44×44px`.
-- Fermeture automatique par clic extérieur ou touche `Échap`.
+### 4. Arsenal Logiciel & Compétences (`.software-card`, `.comp-card`)
+- Fiches individuelles avec points d'ancrage vectoriels dorés aux 4 coins (`.card-anchor`).
+- Jauges de niveau avec dégradé harmonisé or champagne (`#dfb96c` ➔ `#f7d48d` ➔ `#fae4b2`) et lueur dorée.
+- Badges d'outils et compétences encadrés avec délicatesse en or champagne.
+
+### 5. Modale Quick-View (`.project-modal`)
+- Dialogue centré accessible avec bouton de fermeture tactile de 44×44px.
+- Image haute résolution, liste des outils et lien direct vers l'étude de cas Behance.
 
 ---
 
 ## Do's and Don'ts
 
 ### Do's
-- **DO** utiliser exclusivement les images et données des 16 projets vérifiés sur le profil Behance officiel de Dahmani Creator.
-- **DO** préserver une hiérarchie typographique limpide avec `Syne` pour les titres et `Plus Jakarta Sans` pour le corps.
-- **DO** maintenir les 4 micro-points d'ancrage vectoriels sur les composants interactifs majeurs.
-- **DO** vérifier que tout nouveau texte respecte le ratio de contraste minimal de 4.5:1 sur fond sombre.
-- **DO** conserver des transitions d'opacité souples même en mode `prefers-reduced-motion`.
+- **DO** appliquer exclusivement la palette `#f7d48d` et `#101a2c` pour tous les nouveaux éléments et ajustements graphiques.
+- **DO** préserver l'authenticité absolue des 16 projets Behance officiels de Dahmani Creator.
+- **DO** utiliser `assets/logo.png` pour toute représentation de marque du studio.
+- **DO** maintenir le ratio de contraste minimal WCAG AA (≥ 4.5:1) sur tous les textes.
 
 ### Don'ts
-- **DON'T** jamais réintroduire de numérotation devant les pages ou les sections (pas de `01`, `02`, `03` devant *Accueil*, *À Propos*, etc.).
-- **DON'T** jamais ajouter de champ de budget dans le formulaire de brief.
-- **DON'T** jamais remplacer les projets réels par des mockups générés par IA ou des visuels de banques d'images tierces.
-- **DON'T** utiliser de dégradés rose néon ou violet criard qui pollueraient la palette Illustrator ambre et or.
-- **DON'T** utiliser d'émojis mobiles système pour les compétences stratégiques ; utiliser exclusivement les icônes vectorielles SVG.
+- **DON'T** jamais réintroduire de numérotation devant les pages ou les sections (`01`, `02`, `03` devant *Accueil*, *Services*, etc.).
+- **DON'T** jamais réintégrer de champ ou radio bouton de budget dans le formulaire de brief.
+- **DON'T** utiliser d'accents criards néon cyan ou rose désynchronisés du système de design or champagne.
+- **DON'T** remplacer les créations graphiques de Behance par des images fictives ou générées.
