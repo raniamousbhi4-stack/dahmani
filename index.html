@@ -100,6 +100,14 @@
     }, 850);
   </script>
 
+  <!-- Seamless View & Section Transition Curtain (Barba.js / Navigation) -->
+  <div class="transition-curtain" id="transitionCurtain" aria-hidden="true">
+    <div class="curtain-inner">
+      <img src="assets/logo.png" alt="" class="curtain-logo">
+      <span class="curtain-label">DAHMANI CREATOR STUDIO</span>
+    </div>
+  </div>
+
   <!-- Header / Navigation -->
   <header class="site-header" id="header">
     <div class="header-inner container">
@@ -116,7 +124,7 @@
 
       <!-- Desktop Navigation Menu -->
       <nav class="desktop-nav" aria-label="Navigation principale">
-        <ul class="nav-list">
+        <ul class="nav-list" id="navList">
           <li class="nav-item"><a href="#home" class="nav-link active" data-nav="home">Accueil</a></li>
           <li class="nav-item"><a href="#about" class="nav-link" data-nav="about">À Propos</a></li>
           <li class="nav-item"><a href="#services" class="nav-link" data-nav="services">Services</a></li>
@@ -124,6 +132,7 @@
           <li class="nav-item"><a href="#behance" class="nav-link" data-nav="behance">Behance</a></li>
           <li class="nav-item"><a href="#skills" class="nav-link" data-nav="skills">Compétences</a></li>
           <li class="nav-item"><a href="#contact" class="nav-link" data-nav="contact">Contact</a></li>
+          <span class="nav-sliding-pill" id="navSlidingPill" aria-hidden="true"></span>
         </ul>
       </nav>
 
@@ -153,6 +162,10 @@
           <span class="toggle-bar"></span>
         </button>
       </div>
+    </div>
+    <!-- Scroll Progress Track -->
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-fill" id="scrollProgressFill"></div>
     </div>
   </header>
 
@@ -208,7 +221,7 @@
             <li class="fs-nav-item">
               <a href="#contact" class="fs-nav-link" data-bg="contact">
                 <span class="fs-nav-title">Contact</span>
-                <span class="fs-nav-hint">Démarrer un projet</span>
+                <span class="fs-nav-hint">Restons connectés</span>
               </a>
             </li>
           </ul>
@@ -218,11 +231,6 @@
           <div class="fs-info-card">
             <h4 class="fs-info-title">DAHMANI CREATOR</h4>
             <p class="fs-info-desc">Graphic Designer &amp; Creative Designer spécialisé dans la création d'identités visuelles mémorables, branding et univers graphiques sur-mesure.</p>
-            
-            <div class="fs-contact-direct">
-              <span class="fs-label">EMAIL DIRECT</span>
-              <a href="mailto:dahmani.creator@gmail.com" class="fs-email-link">dahmani.creator@gmail.com</a>
-            </div>
 
             <div class="fs-behance-direct">
               <span class="fs-label">PORTFOLIO OFFICIEL</span>
@@ -247,6 +255,13 @@
     <!-- 1. SECTION HOME / HERO                                            -->
     <!-- ================================================================= -->
     <section class="section-hero" id="home">
+      <!-- Subtle Adobe Illustrator Artboard Architectural Grid -->
+      <div class="hero-artboard-guides" aria-hidden="true">
+        <span class="artboard-corner tl"></span>
+        <span class="artboard-corner tr"></span>
+        <span class="artboard-corner bl"></span>
+        <span class="artboard-corner br"></span>
+      </div>
       <div class="container hero-container">
         
         <!-- Top Status & Availability Badge -->
@@ -301,7 +316,7 @@
               </a>
 
               <a href="#contact" class="btn-ghost magnet-elem" data-cursor-text="CONTACT">
-                <span>Démarrer un brief</span>
+                <span>Me contacter</span>
                 <span class="arrow-diag">↗</span>
               </a>
             </div>
@@ -440,7 +455,7 @@
               <div class="designer-badge-card">
                 <div class="designer-badge-header">
                   <span class="badge-role-tag">GRAPHIC &amp; VIDEO</span>
-                  <span class="badge-exp">TUNISIA</span>
+                  <span class="badge-exp">CREATIVE STUDIO</span>
                 </div>
                 <div class="designer-badge-name">Dahmani Creator</div>
                 <div class="designer-badge-skills">Design • Motion • Video Editing</div>
@@ -1473,21 +1488,34 @@
 
             <div class="behance-highlights-grid">
               <div class="highlight-item">
-                <div class="highlight-icon">📁</div>
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+                  </svg>
+                </div>
                 <div class="highlight-text">
                   <strong>Études de cas intégrales</strong>
                   <span>Du brief initial au rendu final multi-supports.</span>
                 </div>
               </div>
               <div class="highlight-item">
-                <div class="highlight-icon">🔍</div>
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                  </svg>
+                </div>
                 <div class="highlight-text">
                   <strong>Processus de création</strong>
                   <span>Croquis, grilles de construction vectorielle et moodboards.</span>
                 </div>
               </div>
               <div class="highlight-item">
-                <div class="highlight-icon">✨</div>
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                  </svg>
+                </div>
                 <div class="highlight-text">
                   <strong>Rendus Haute Définition</strong>
                   <span>Mockups réalistes, détails d'impression et finitions.</span>
@@ -1888,165 +1916,58 @@
 
 
     <!-- ================================================================= -->
-    <!-- 7. SECTION CONTACT (FORMULAIRE & COORDONNÉES)                     -->
+    <!-- 7. SECTION CONTACT (MINIMALISTE & ÉPURÉE)                         -->
     <!-- ================================================================= -->
     <section class="section-contact section-padding" id="contact">
       <div class="container">
         
         <!-- Section Header -->
-        <div class="section-header reveal-fade">
-          <div class="section-tag">
-            <span class="tag-title">CONTACT &amp; COLLABORATION</span>
-          </div>
-          <div class="section-header-flex">
-            <h2 class="section-title">
-              Prêt à créer quelque chose <span class="gradient-text">d'extraordinaire</span> ?
-            </h2>
-            <p class="section-subtitle">
-              Une nouvelle marque, une refonte graphique, une affiche ou un packaging ? Parlons de vos objectifs et donnons vie à votre vision.
-            </p>
-          </div>
+        <div class="section-header section-header-centered reveal-fade">
+          <h2 class="section-title">
+            Prêt à collaborer sur votre <span class="gradient-text">prochain projet</span> ?
+          </h2>
+          <p class="section-subtitle">
+            Direction artistique, identité visuelle ou création graphique sur-mesure : échangeons directement autour de votre vision.
+          </p>
         </div>
 
-        <div class="contact-grid">
-          
-          <!-- Column 1: Coordonnées & Direct Actions -->
-          <div class="contact-info-col reveal-slide">
-            
-            <div class="contact-card-highlight">
+        <!-- Centered Minimalist Contact Showcase Card -->
+        <div class="contact-minimal-wrapper">
+          <div class="contact-minimal-card">
+            <div class="card-anchor tl"></div>
+            <div class="card-anchor tr"></div>
+            <div class="card-anchor bl"></div>
+            <div class="card-anchor br"></div>
+
+            <div class="contact-minimal-content">
               <div class="contact-card-header">
                 <span class="pulse-dot"></span>
-                <span class="avail-title">DISPONIBILITÉ IMMÉDIATE</span>
+                <span class="avail-title">DISPONIBLE POUR NOUVEAUX PROJETS</span>
               </div>
-              <h3 class="contact-highlight-title">Dahmani Creator Studio</h3>
+              <h3 class="contact-highlight-title">Dahmani Creator</h3>
               <p class="contact-highlight-text">
-                Disponible pour des projets freelance, collaborations de direction artistique et missions créatives partout dans le monde.
+                Retrouvez l'ensemble de mes créations et initiez une collaboration directement via mon espace créatif officiel sur Behance.
               </p>
 
-              <!-- Direct Email Box with Copy Button -->
-              <div class="direct-email-box">
-                <span class="email-label">EMAIL OFFICIEL</span>
-                <div class="email-action-row">
-                  <a href="mailto:dahmani.creator@gmail.com" class="email-address-link" id="emailAddressLink">
-                    dahmani.creator@gmail.com
-                  </a>
-                  <button class="btn-copy-email" id="btnCopyEmail" aria-label="Copier l'adresse email dans le presse-papier">
-                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
-                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
-                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              <div class="contact-minimal-actions">
+                <a href="https://www.behance.net/DahmaniCreator" target="_blank" rel="noopener noreferrer" class="btn-primary magnet-elem" data-cursor-text="BEHANCE">
+                  <span class="btn-content">
+                    <svg class="behance-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                      <path d="M7.64 12.04c.83-.34 1.39-1.07 1.39-2.02 0-1.63-1.25-2.52-3.11-2.52H1v9h5.18c2.03 0 3.32-.98 3.32-2.76 0-1.07-.63-1.46-1.86-1.7zm-3.8-3.07h1.95c.87 0 1.4.38 1.4 1.13 0 .78-.53 1.16-1.4 1.16H3.84V8.97zm2.14 6.06H3.84v-2.52h2.14c.95 0 1.54.43 1.54 1.26 0 .82-.59 1.26-1.54 1.26zm10.74-4.83c-2.45 0-4.07 1.77-4.07 4.29 0 2.59 1.62 4.3 4.19 4.3 1.95 0 3.23-.97 3.75-2.48h-2.1c-.32.61-.88.94-1.65.94-1.16 0-1.89-.78-1.95-1.99h5.81c.04-.26.06-.52.06-.79 0-2.46-1.54-4.27-4.04-4.27zm-1.83 3.36c.14-.99.8-1.68 1.83-1.68 1.01 0 1.64.69 1.76 1.68h-3.59zM14.5 7h4.4v1.3h-4.4z"/>
                     </svg>
-                    <span class="copy-text">Copier</span>
-                  </button>
-                </div>
-                <div class="email-guarantee">
-                  <span class="check-icon">✓</span>
-                  <span>Réponse garantie sous 24 heures ouvrées</span>
-                </div>
-              </div>
+                    <span>Me contacter sur Behance</span>
+                    <span class="arrow-diag">↗</span>
+                  </span>
+                </a>
 
-              <!-- Send Direct Email Button -->
-              <a href="mailto:dahmani.creator@gmail.com?subject=Nouvelle%20demande%20de%20projet%20-%20Dahmani%20Creator" class="btn-send-direct magnet-elem">
-                <span class="btn-content">
-                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                    <polyline points="22,6 12,13 2,6"/>
-                  </svg>
-                  <span>Envoyer un email directement</span>
-                </span>
-              </a>
-
-              <!-- Behance Link in Contact -->
-              <div class="contact-behance-box">
-                <span class="cb-label">PORTFOLIO BEHANCE :</span>
-                <a href="https://www.behance.net/DahmaniCreator" target="_blank" rel="noopener noreferrer" class="cb-link">
-                  behance.net/DahmaniCreator ↗
+                <a href="#works" class="btn-secondary magnet-elem" data-cursor-text="PROJETS">
+                  <span class="btn-content">
+                    <span>Explorer les réalisations</span>
+                  </span>
                 </a>
               </div>
-
             </div>
-
           </div>
-
-          <!-- Column 2: Interactive Contact Form -->
-          <div class="contact-form-col reveal-slide">
-            
-            <form class="contact-form" id="contactForm" novalidate>
-              
-              <div class="form-header-line">
-                <h3 class="form-title">Démarrer un brief de projet</h3>
-                <span class="required-hint">* Champs obligatoires</span>
-              </div>
-
-              <!-- Field: Name -->
-              <div class="form-group" id="groupName">
-                <label for="userName" class="form-label">Votre Nom &amp; Prénom *</label>
-                <div class="input-wrapper">
-                  <input type="text" id="userName" name="userName" class="form-input" placeholder="Ex: Alexandre Laurent" required autocomplete="name">
-                  <span class="input-glow"></span>
-                </div>
-                <span class="form-error-msg" id="nameError">Veuillez renseigner votre nom.</span>
-              </div>
-
-              <!-- Field: Email -->
-              <div class="form-group" id="groupEmail">
-                <label for="userEmail" class="form-label">Votre Adresse Email *</label>
-                <div class="input-wrapper">
-                  <input type="email" id="userEmail" name="userEmail" class="form-input" placeholder="Ex: alexandre@entreprise.com" required autocomplete="email">
-                  <span class="input-glow"></span>
-                </div>
-                <span class="form-error-msg" id="emailError">Veuillez renseigner un email valide.</span>
-              </div>
-
-              <!-- Field: Project Type (Select / Chips) -->
-              <div class="form-group" id="groupService">
-                <label for="projectType" class="form-label">Type de Projet Souhaité *</label>
-                <div class="input-wrapper select-wrapper">
-                  <select id="projectType" name="projectType" class="form-select" required>
-                    <option value="" disabled selected>Sélectionnez un service...</option>
-                    <option value="Branding & Identité">Branding &amp; Identité de marque complète</option>
-                    <option value="Logo Design">Logo Design &amp; Monogramme</option>
-                    <option value="Visual Identity">Visual Identity &amp; Charte Graphique</option>
-                    <option value="Poster Design">Poster Design &amp; Affiche artistique</option>
-                    <option value="Social Media Design">Social Media Design &amp; Kits réseaux</option>
-                    <option value="Packaging">Packaging Design &amp; Étiquette produit</option>
-                    <option value="UI/UX Design">UI/UX Design &amp; Interface Web/App</option>
-                    <option value="Motion Design">Motion Design &amp; Animation de logo</option>
-                    <option value="Autre projet créatif">Autre projet créatif sur-mesure</option>
-                  </select>
-                  <span class="select-arrow">▼</span>
-                </div>
-                <span class="form-error-msg" id="serviceError">Veuillez sélectionner un type de projet.</span>
-              </div>
-
-
-              <!-- Field: Message -->
-              <div class="form-group" id="groupMessage">
-                <label for="userMessage" class="form-label">Détails de votre Projet *</label>
-                <div class="input-wrapper">
-                  <textarea id="userMessage" name="userMessage" class="form-textarea" rows="4" placeholder="Décrivez votre vision, vos objectifs, les supports souhaités et vos délais..." required></textarea>
-                  <span class="input-glow"></span>
-                </div>
-                <span class="form-error-msg" id="messageError">Veuillez décrire brièvement votre projet.</span>
-              </div>
-
-              <!-- Submit Button -->
-              <div class="form-submit-row">
-                <button type="submit" class="btn-submit magnet-elem" id="submitBtn">
-                  <span class="btn-content">
-                    <span class="submit-text">Envoyer mon message</span>
-                    <svg class="submit-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                      <line x1="22" y1="2" x2="11" y2="13"/>
-                      <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-                    </svg>
-                  </span>
-                  <span class="btn-glow"></span>
-                </button>
-              </div>
-
-            </form>
-
-          </div>
-
         </div>
 
       </div>
@@ -2069,7 +1990,7 @@
 
       <div class="footer-main-grid">
         
-        <!-- Col 1: Bio & Contacts -->
+        <!-- Col 1: Brand Summary -->
         <div class="footer-col footer-col-brand">
           <div class="footer-logo">
             <img src="assets/logo.png" alt="Dahmani Creator Studio Logo" class="footer-logo-img">
@@ -2079,10 +2000,6 @@
             Direction artistique d'exception, design graphique d'avant-garde et identités visuelles mémorables.
           </p>
           <div class="footer-contact-info">
-            <div class="fc-item">
-              <span class="fc-label">Email :</span>
-              <a href="mailto:dahmani.creator@gmail.com" class="fc-link">dahmani.creator@gmail.com</a>
-            </div>
             <div class="fc-item">
               <span class="fc-label">Portfolio :</span>
               <a href="https://www.behance.net/DahmaniCreator" target="_blank" rel="noopener noreferrer" class="fc-link">behance.net/DahmaniCreator</a>
@@ -2119,23 +2036,16 @@
           </ul>
         </div>
 
-        <!-- Col 4: Behance & Social Presence -->
+        <!-- Col 4: Behance & Back to Top -->
         <div class="footer-col footer-col-social">
-          <h4 class="footer-heading">Présence &amp; Réseaux</h4>
-          <p class="footer-social-desc">Suivez mon travail et mes explorations graphiques au quotidien :</p>
+          <h4 class="footer-heading">Portfolio Officiel</h4>
+          <p class="footer-social-desc">Découvrez mes dernières créations graphiques et études de cas :</p>
           <div class="footer-social-pills">
             <a href="https://www.behance.net/DahmaniCreator" target="_blank" rel="noopener noreferrer" class="social-pill behance-pill" aria-label="Behance Dahmani Creator">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
                 <path d="M7.64 12.04c.83-.34 1.39-1.07 1.39-2.02 0-1.63-1.25-2.52-3.11-2.52H1v9h5.18c2.03 0 3.32-.98 3.32-2.76 0-1.07-.63-1.46-1.86-1.7zm-3.8-3.07h1.95c.87 0 1.4.38 1.4 1.13 0 .78-.53 1.16-1.4 1.16H3.84V8.97zm2.14 6.06H3.84v-2.52h2.14c.95 0 1.54.43 1.54 1.26 0 .82-.59 1.26-1.54 1.26zm10.74-4.83c-2.45 0-4.07 1.77-4.07 4.29 0 2.59 1.62 4.3 4.19 4.3 1.95 0 3.23-.97 3.75-2.48h-2.1c-.32.61-.88.94-1.65.94-1.16 0-1.89-.78-1.95-1.99h5.81c.04-.26.06-.52.06-.79 0-2.46-1.54-4.27-4.04-4.27zm-1.83 3.36c.14-.99.8-1.68 1.83-1.68 1.01 0 1.64.69 1.76 1.68h-3.59zM14.5 7h4.4v1.3h-4.4z"/>
               </svg>
               <span>Behance @DahmaniCreator</span>
-            </a>
-            <a href="mailto:dahmani.creator@gmail.com" class="social-pill email-pill" aria-label="Envoyer un email à Dahmani Creator">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                <polyline points="22,6 12,13 2,6"/>
-              </svg>
-              <span>dahmani.creator@gmail.com</span>
             </a>
           </div>
 
@@ -2174,7 +2084,7 @@
         
         <div class="modal-body-grid">
           <div class="modal-media-col">
-            <img src="" alt="Aperçu du projet Dahmani Creator" class="modal-preview-img" id="modalImg">
+            <img src="assets/images/project-podcast-solution.png" alt="Aperçu du projet Dahmani Creator" class="modal-preview-img" id="modalImg">
           </div>
           <div class="modal-info-col">
             <div class="modal-meta-tag" id="modalCategory">Catégorie</div>
@@ -2216,7 +2126,7 @@
   <!-- Floating Toast Notification -->
   <div class="toast-notification" id="toastNotification" role="alert" aria-live="polite">
     <div class="toast-icon" id="toastIcon">✓</div>
-    <div class="toast-message" id="toastMessage">Email copié avec succès !</div>
+    <div class="toast-message" id="toastMessage">Prêt pour votre projet !</div>
   </div>
 
 

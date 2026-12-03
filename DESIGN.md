@@ -114,41 +114,45 @@ Chaque surface, carte et élément interactif s'inscrit dans un univers de haute
 
 ## Motion & Transitions
 
-- **Lenis Easing :** `(t) => Math.min(1, 1.001 - Math.pow(2, -10 * t))` synchronisé au ticker GSAP.
-- **GSAP ScrollTrigger :** Révélation progressive au fur et à mesure du scroll :
-  - Hero stagger sur les lignes de titre et badges.
-  - Révélation des fiches projets avec translation `y: 50` et fondu.
-  - Remplissage fluide des jauges d'outils (`data-level`) à l'arrivée dans le viewport.
-  - Incrémentation dynamique des chiffres clés Behance (+16, +98%, etc.).
-- **Barba.js :** Transition douce entre pages et vues via fondu GSAP et repositionnement scrollbar instantané.
-- **Accessible Motion :** En mode `prefers-reduced-motion`, toutes les animations destructrices sont neutralisées tout en préservant des transitions d'opacité fluides de 0.15s pour garantir la clarté visuelle des états.
+- **Lenis Smooth Scroll (`lerp: 0.085`) :** Synchronisé au ticker GSAP (`lagSmoothing(0)`) avec `scroll-behavior: auto` sur `html` pour un défilement inertiel sans saccades.
+- **Navigation Chrome & Repères :**
+  - Barre de progression fine (`.scroll-progress-fill`, 2px or champagne) sous la navbar pilotée par `scaleX` au défilement.
+  - Pilule coulissante (`.nav-sliding-pill`) suivant la section active dans la navigation bureau.
+- **GSAP 3 + ScrollTrigger (contenu visible par défaut avec `immediateRender: false`) :**
+  - **Hero Entrance :** Révélation échelonnée des lignes de titre masquées, compteurs métriques (`08`, `100%`), vitrine 3D avec parallaxe au scroll (`yPercent` + `scale`) et grille artboard avec repères de coupe.
+  - **Progressive Image Reveals :** Apparition par masque `clip-path` et stabilisation d'échelle (`scale: 1.08 ➔ 1`) sur le portrait About, les 16 projets Selected Works et la vitrine Behance.
+  - **Skills & Arsenal :** Spotlights dynamiques suivant le pointeur (`--mx`, `--my`), remplissage fluide des barres d'outils synchronisé au comptage des pourcentages, et activation interactive des 4 phases du processus créatif.
+- **Micro-Interactions & Hover Craft :**
+  - Aimant fluide `gsap.quickTo` sur `.magnet-elem` et inclinaison 3D `perspective(1100px)` sur `.tilt-element`.
+  - Reflet diagonal or champagne (`::after`) au survol de tous les boutons d'action sans déplacement de cible.
+- **Barba.js :** Rideau de transition studio (`.transition-curtain` avec `assets/logo.png`) pour les navigations entre vues, tout en laissant les ancres internes à Lenis.
+- **Accessible Motion :** En mode `prefers-reduced-motion`, les déplacements spatiaux, parallaxes et boucles ambiantes sont supprimés tout en conservant des transitions d'opacité de 0.15s pour la lisibilité des états.
 
 ---
 
 ## Components
 
 ### 1. Logo Officiel (`assets/logo.png`)
-- Intégré dans l'entête de navigation (`.brand-logo-img`, 32×32px avec halo doré doux).
-- Intégré dans le preloader d'introduction (`.preloader-logo-img`, 52×52px dans son écrin vitré pulsating).
-- Intégré dans le pied de page (`.footer-logo-img`, 30×30px).
+- Intégré dans le favicon, le preloader d'introduction (`.preloader-logo-img`), l'entête de navigation (`.brand-logo-img`, 32×32px) et le pied de page (`.footer-logo-img`, 30×30px).
 
 ### 2. Boutons d'Action (`.btn-primary`, `.btn-talk`, `.btn-submit`, `.btn-send-direct`)
 - Fond en dégradé champagne doré : `linear-gradient(135deg, #f7d48d 0%, #fae4b2 45%, #dfb96c 100%)`.
-- Texte : `#101a2c` gras (contraste 11.5:1).
-- Halo doré : `box-shadow: 0 10px 30px rgba(247, 212, 141, 0.35)`.
+- Texte : `#101a2c` gras (contraste 11.5:1) avec reflet spéculaire au survol.
+- Ombre d'élévation neutre : `0 10px 25px -5px rgba(0, 0, 0, 0.6)`.
 
 ### 3. Filtres de Réalisations (`.filter-btn`)
-- Inactif : Fond verre sombre `rgba(16, 26, 44, 0.6)` avec bordure or subtile.
-- Actif : Or champagne plein `#f7d48d` avec texte bleu nuit `#101a2c` et lueur dorée.
+- Inactif : Fond verre bleu nuit `rgba(20, 32, 54, 0.72)` avec bordure or subtile.
+- Actif : Or champagne plein `#f7d48d` avec texte bleu nuit `#101a2c` et ombre neutre d'élévation.
 
 ### 4. Arsenal Logiciel & Compétences (`.software-card`, `.comp-card`)
-- Fiches individuelles avec points d'ancrage vectoriels dorés aux 4 coins (`.card-anchor`).
-- Jauges de niveau avec dégradé harmonisé or champagne (`#dfb96c` ➔ `#f7d48d` ➔ `#fae4b2`) et lueur dorée.
-- Badges d'outils et compétences encadrés avec délicatesse en or champagne.
+- Fiches individuelles avec points d'ancrage vectoriels dorés aux 4 coins (`.card-anchor`) et éclairage de surface interactif suivant le curseur (`--mx`, `--my`).
+- État actif mis en avant (`.is-active` par défaut sur Adobe Illustrator, dynamique au survol).
+- Jauges de niveau avec dégradé harmonisé or champagne (`#dfb96c` ➔ `#f7d48d` ➔ `#fae4b2`).
+- Badges d'outils, icônes SVG homogènes et processus créatif interactif en 4 phases.
 
 ### 5. Modale Quick-View (`.project-modal`)
-- Dialogue centré accessible avec bouton de fermeture tactile de 44×44px.
-- Image haute résolution, liste des outils et lien direct vers l'étude de cas Behance.
+- Dialogue centré accessible (`aria-modal="true"`, retour de focus au déclencheur) avec bouton de fermeture tactile de 44×44px.
+- Image de repli valide, liste des outils, animation échelonnée des métadonnées et lien direct vers l'étude de cas Behance.
 
 ---
 
